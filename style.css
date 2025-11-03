@@ -1,0 +1,67 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Protest Riot', cursive;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #ffdde1;
+  background-image: linear-gradient(315deg, #ffdde1 0%, #ee9ca7 74%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.container {
+  text-align: center;
+}
+
+.cat-img {
+  width: 250px;
+  height: auto;
+  border-radius: 15px;
+}
+
+.title {
+  font-size: 1.8em;
+  color: #e60073;
+  margin: 20px 0;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.btn {
+  font-size: 1.2em;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.btn--yes {
+  background-color: #ff4da6;
+  color: white;
+}
+
+.btn--yes:hover {
+  transform: scale(1.1);
+  background-color: #ff80bf;
+}
+
+.btn--no {
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+.btn--no:hover {
+  transform: scale(1.1);
+  background-color: #ffe6f2;
+}
